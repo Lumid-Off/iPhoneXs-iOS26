@@ -1,0 +1,416 @@
+{
+  "ported_d321ap_kexts": [
+    {
+      "bundle_id": "com.apple.driver.AppleSummitLCD",
+      "donor": "iPhone12,3_26.0.1_23A355",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff0075f8620",
+          "vmsize": "0x152e",
+          "file_offset": "0x05F4620",
+          "filesize": "0x152e"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff009d3adc0",
+          "vmsize": "0x6d84",
+          "file_offset": "0x2D36DC0",
+          "filesize": "0x6d84"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a893090",
+          "vmsize": "0x151",
+          "file_offset": "0x388F090",
+          "filesize": "0x151"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007bc3c30",
+          "vmsize": "0x19d8",
+          "file_offset": "0x0BBFC30",
+          "filesize": "0x19d8"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleFAN53740",
+      "donor": "iPhone12,3_26.0.1_23A355",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff007342130",
+          "vmsize": "0x7ae",
+          "file_offset": "0x033E130",
+          "filesize": "0x7ae"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff009178120",
+          "vmsize": "0x15a4",
+          "file_offset": "0x2174120",
+          "filesize": "0x15a4"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8a54d0",
+          "vmsize": "0x134",
+          "file_offset": "0x38A14D0",
+          "filesize": "0x134"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007f0b2f8",
+          "vmsize": "0x888",
+          "file_offset": "0x0F072F8",
+          "filesize": "0x888"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleAcornDisplayPMU",
+      "donor": "iPhone12,3_26.0.1_23A355",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff0073143b0",
+          "vmsize": "0x9c1",
+          "file_offset": "0x03103B0",
+          "filesize": "0x9c1"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff0097dc8d0",
+          "vmsize": "0x1754",
+          "file_offset": "0x27D88D0",
+          "filesize": "0x1754"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8a3cb8",
+          "vmsize": "0x150",
+          "file_offset": "0x389FCB8",
+          "filesize": "0x150"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007d82820",
+          "vmsize": "0xee8",
+          "file_offset": "0x0D7E820",
+          "filesize": "0xee8"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleEmbeddedTouchEEPROM",
+      "donor": "iPhone12,3_26.0.1_23A355",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff00741ece0",
+          "vmsize": "0xf45",
+          "file_offset": "0x041ACE0",
+          "filesize": "0xf45"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff0097a6bd0",
+          "vmsize": "0x1904",
+          "file_offset": "0x27A2BD0",
+          "filesize": "0x1904"
+        },
+        "__DATA": {
+          "va": "0xfffffff00aa1bda8",
+          "vmsize": "0x14c",
+          "file_offset": "0x3A17DA8",
+          "filesize": "0x14c"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007d88180",
+          "vmsize": "0xe18",
+          "file_offset": "0x0D84180",
+          "filesize": "0xe18"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleCS35L27Amp",
+      "donor": "iPhone12,3_26.0.1_23A355",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff00711e160",
+          "vmsize": "0xbfd8",
+          "file_offset": "0x011A160",
+          "filesize": "0xbfd8"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff008d21a90",
+          "vmsize": "0x1570c",
+          "file_offset": "0x1D1DA90",
+          "filesize": "0x1570c"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8aeb18",
+          "vmsize": "0x100",
+          "file_offset": "0x38AAB18",
+          "filesize": "0x100"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007f09520",
+          "vmsize": "0x1cb8",
+          "file_offset": "0x0F05520",
+          "filesize": "0x1cb8"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleIDV",
+      "donor": "iPhone12,3_26.0.1_23A355",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff0075f16a0",
+          "vmsize": "0x1b7d",
+          "file_offset": "0x05ED6A0",
+          "filesize": "0x1b7d"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff0098c5040",
+          "vmsize": "0x89a4",
+          "file_offset": "0x28C1040",
+          "filesize": "0x89a4"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8a3e20",
+          "vmsize": "0x128",
+          "file_offset": "0x389FE20",
+          "filesize": "0x128"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007cf0490",
+          "vmsize": "0x1020",
+          "file_offset": "0x0CEC490",
+          "filesize": "0x1020"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleCS42L75Audio",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff007400ae0",
+          "vmsize": "0x19a88",
+          "file_offset": "0x03FCAE0",
+          "filesize": "0x19a88"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff00888d860",
+          "vmsize": "0x4cbdc",
+          "file_offset": "0x1889860",
+          "filesize": "0x4cbdc"
+        },
+        "__DATA": {
+          "va": "0xfffffff00aa27d20",
+          "vmsize": "0x3e8",
+          "file_offset": "0x3A23D20",
+          "filesize": "0x3e8"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007e005b8",
+          "vmsize": "0x7840",
+          "file_offset": "0x0DFC5B8",
+          "filesize": "0x7840"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleEmbeddedAudioResourceManager",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff007309420",
+          "vmsize": "0x2d1c",
+          "file_offset": "0x0305420",
+          "filesize": "0x2d1c"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff008d378e0",
+          "vmsize": "0x2a90",
+          "file_offset": "0x1D338E0",
+          "filesize": "0x2a90"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8a5380",
+          "vmsize": "0x100",
+          "file_offset": "0x38A1380",
+          "filesize": "0x100"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007b0e278",
+          "vmsize": "0x810",
+          "file_offset": "0x0B0A278",
+          "filesize": "0x810"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleHapticsSupportCallan",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff00732bf00",
+          "vmsize": "0x3989",
+          "file_offset": "0x0327F00",
+          "filesize": "0x3989"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff008c55580",
+          "vmsize": "0x1f5fc",
+          "file_offset": "0x1C51580",
+          "filesize": "0x1f5fc"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a893e90",
+          "vmsize": "0x919",
+          "file_offset": "0x388FE90",
+          "filesize": "0x919"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007baab68",
+          "vmsize": "0x3e98",
+          "file_offset": "0x0BA6B68",
+          "filesize": "0x3e98"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleC26Charger",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff00741ac90",
+          "vmsize": "0x2694",
+          "file_offset": "0x0416C90",
+          "filesize": "0x2694"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff009d27940",
+          "vmsize": "0x131e0",
+          "file_offset": "0x2D23940",
+          "filesize": "0x131e0"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8937d8",
+          "vmsize": "0x410",
+          "file_offset": "0x388F7D8",
+          "filesize": "0x410"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007b0eb98",
+          "vmsize": "0x60e8",
+          "file_offset": "0x0B0AB98",
+          "filesize": "0x60e8"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleIDBusCharger",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff007107520",
+          "vmsize": "0x17f8",
+          "file_offset": "0x0103520",
+          "filesize": "0x17f8"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff0095318a0",
+          "vmsize": "0x46bc",
+          "file_offset": "0x252D8A0",
+          "filesize": "0x46bc"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a8948b8",
+          "vmsize": "0x150",
+          "file_offset": "0x38908B8",
+          "filesize": "0x150"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007bc60f0",
+          "vmsize": "0x17a8",
+          "file_offset": "0x0BC20F0",
+          "filesize": "0x17a8"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleSMCWirelessCharger",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff007103d90",
+          "vmsize": "0x362f",
+          "file_offset": "0x00FFD90",
+          "filesize": "0x362f"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff008d96190",
+          "vmsize": "0xf7cc",
+          "file_offset": "0x1D92190",
+          "filesize": "0xf7cc"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a894a60",
+          "vmsize": "0x19c",
+          "file_offset": "0x3890A60",
+          "filesize": "0x19c"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007d867d0",
+          "vmsize": "0x1498",
+          "file_offset": "0x0D827D0",
+          "filesize": "0x1498"
+        }
+      }
+    },
+    {
+      "bundle_id": "com.apple.driver.AppleAD5860",
+      "donor": "iPhone11,2_18.7.12_22H390",
+      "segments_in_relocated_kernelcache": {
+        "__TEXT": {
+          "va": "0xfffffff0071090b0",
+          "vmsize": "0x1a49",
+          "file_offset": "0x01050B0",
+          "filesize": "0x1a49"
+        },
+        "__TEXT_EXEC": {
+          "va": "0xfffffff008825210",
+          "vmsize": "0x3d24",
+          "file_offset": "0x1821210",
+          "filesize": "0x3d24"
+        },
+        "__DATA": {
+          "va": "0xfffffff00a895b20",
+          "vmsize": "0x100",
+          "file_offset": "0x3891B20",
+          "filesize": "0x100"
+        },
+        "__DATA_CONST": {
+          "va": "0xfffffff007d53158",
+          "vmsize": "0x7a8",
+          "file_offset": "0x0D4F158",
+          "filesize": "0x7a8"
+        }
+      }
+    }
+  ],
+  "pruned_ipad_cavity_kexts": [
+    "com.apple.driver.AppleANXDPTX",
+    "com.apple.driver.AppleBiometricSensor",
+    "com.apple.driver.AppleBiometricServices",
+    "com.apple.driver.AppleCS42L83Audio",
+    "com.apple.driver.AppleCS46L10Audio",
+    "com.apple.driver.AppleDPDisplay",
+    "com.apple.driver.AppleHPM",
+    "com.apple.driver.AppleHighVoltageCharger",
+    "com.apple.driver.AppleLMBacklight",
+    "com.apple.driver.AppleMAX98728Amp",
+    "com.apple.driver.ApplePencilDriver",
+    "com.apple.driver.AppleTCA7408GPIOIC",
+    "com.apple.driver.AppleUSBLightningAdapter",
+    "com.apple.driver.AppleUVDM",
+    "com.apple.driver.AppleUVDMDriver",
+    "com.apple.driver.driverkit.serial",
+    "com.apple.driver.usb.cdc.acm",
+    "com.apple.driver.usb.serial",
+    "com.apple.iokit.IODisplayPortFamily",
+    "com.apple.security.AKSAnalytics"
+  ]
+}

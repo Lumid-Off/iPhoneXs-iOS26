@@ -1,0 +1,1625 @@
+{
+  "base_devicetree": "iPhone11,2 18.7.12 (22H390) Firmware/all_flash/DeviceTree.d321ap.im4p",
+  "donor_schema_devicetree": "iPad11,2 26.0.1 (23A355) Firmware/all_flash/DeviceTree.j211ap.im4p",
+  "variants": {
+    "ramdisk": {
+      "added_nodes": {
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data": {
+          "os_env_type": {
+            "hex": "09000000"
+          },
+          "max_fs_entries": {
+            "hex": "04000000"
+          },
+          "name": {
+            "ascii": "fstab-ephemeral-devrecov-data",
+            "hex": "66737461622d657068656d6572616c2d6465767265636f762d6461746100"
+          },
+          "AAPL,phandle": {
+            "hex": "2c010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/ephemeral-diag-data-vol": {
+          "AAPL,phandle": {
+            "hex": "2e010000"
+          },
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,size=3145728,template=/private/var/",
+            "hex": "6e6f737569642c6e6f6465762c73697a653d333134353732382c74656d706c6174653d2f707269766174652f7661722f00"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_passno": {
+            "hex": "02000000"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/var",
+            "hex": "2f707269766174652f76617200"
+          },
+          "vol.fs_name": {
+            "ascii": "Data",
+            "hex": "4461746100"
+          },
+          "vol.fs_ephemeral": {
+            "hex": ""
+          },
+          "name": {
+            "ascii": "ephemeral-diag-data-vol",
+            "hex": "657068656d6572616c2d646961672d646174612d766f6c00"
+          },
+          "vol.fs_mntorder": {
+            "hex": "00000000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/hardware-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_role": {
+            "hex": "40010000"
+          },
+          "vol.fs_name": {
+            "ascii": "Hardware",
+            "hex": "486172647761726500"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/var/hardware",
+            "hex": "2f707269766174652f7661722f686172647761726500"
+          },
+          "vol.fs_passno": {
+            "hex": "02000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "06000000"
+          },
+          "name": {
+            "ascii": "hardware-vol",
+            "hex": "68617264776172652d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "30010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/preboot-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "ro",
+            "hex": "726f00"
+          },
+          "vol.fs_role": {
+            "hex": "10000000"
+          },
+          "vol.fs_name": {
+            "ascii": "Preboot",
+            "hex": "507265626f6f7400"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/preboot",
+            "hex": "2f707269766174652f707265626f6f7400"
+          },
+          "vol.fs_passno": {
+            "hex": "01000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "preboot-vol",
+            "hex": "707265626f6f742d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "2f010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/xart-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_role": {
+            "hex": "00010000"
+          },
+          "vol.fs_name": {
+            "ascii": "xART",
+            "hex": "7841525400"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/xarts",
+            "hex": "2f707269766174652f786172747300"
+          },
+          "vol.fs_passno": {
+            "hex": "01000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "02000000"
+          },
+          "name": {
+            "ascii": "xart-vol",
+            "hex": "786172742d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "2d010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment": {
+          "name": {
+            "ascii": "device-recovery-environment",
+            "hex": "6465766963652d7265636f766572792d656e7669726f6e6d656e7400"
+          },
+          "AAPL,phandle": {
+            "hex": "31010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/amfi-allows-trust-cache-load": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "amfi-allows-trust-cache-load",
+            "hex": "616d66692d616c6c6f77732d74727573742d63616368652d6c6f616400"
+          },
+          "property_name": {
+            "ascii": "amfi-allows-trust-cache-load",
+            "hex": "616d66692d616c6c6f77732d74727573742d63616368652d6c6f616400"
+          },
+          "AAPL,phandle": {
+            "hex": "34010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/ephemeral-devrecov-data-volume": {
+          "node": {
+            "ascii": "fstab",
+            "hex": "667374616200"
+          },
+          "replacement": {
+            "ascii": "fstab-ephemeral-devrecov-data",
+            "hex": "66737461622d657068656d6572616c2d6465767265636f762d6461746100"
+          },
+          "name": {
+            "ascii": "ephemeral-devrecov-data-volume",
+            "hex": "657068656d6572616c2d6465767265636f762d646174612d766f6c756d6500"
+          },
+          "AAPL,phandle": {
+            "hex": "32010000"
+          },
+          "parent": {
+            "ascii": "/filesystems",
+            "hex": "2f66696c6573797374656d7300"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/ephemeral-storage": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "ephemeral-storage",
+            "hex": "657068656d6572616c2d73746f7261676500"
+          },
+          "property_name": {
+            "ascii": "ephemeral-storage",
+            "hex": "657068656d6572616c2d73746f7261676500"
+          },
+          "AAPL,phandle": {
+            "hex": "33010000"
+          }
+        },
+        "/device-tree/osenvironments/trusted-darwinos-environment/set-userspace-reboot-rem": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "set-userspace-reboot-rem",
+            "hex": "7365742d7573657273706163652d7265626f6f742d72656d00"
+          },
+          "property_name": {
+            "ascii": "darwinos-userspace-reboot",
+            "hex": "64617277696e6f732d7573657273706163652d7265626f6f7400"
+          },
+          "AAPL,phandle": {
+            "hex": "35010000"
+          }
+        }
+      },
+      "removed_nodes": [],
+      "changed_node_properties": {
+        "/device-tree/arm-io/aop/iop-aop-nub": {
+          "added": {
+            "aop-target": {
+              "hex": "01000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/apcie": {
+          "added": {
+            "domain-id": {
+              "hex": "00000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/dart-disp0": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "dart,t8020",
+                "hex": "646172742c743830323000"
+              },
+              "to": {
+                "ascii": "bootfb,keep",
+                "hex": "626f6f7466622c6b65657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/dart-isp": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "dart,t8020",
+                "hex": "646172742c743830323000"
+              },
+              "to": {
+                "ascii": "bootfb,keep",
+                "hex": "626f6f7466622c6b65657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/disp0": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "disp0,t8020",
+                "hex": "64697370302c743830323000"
+              },
+              "to": {
+                "ascii": "bootfb,keep",
+                "hex": "626f6f7466622c6b65657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/isp": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "isp,t8020\u0000isp,s5l8960x",
+                "hex": "6973702c7438303230006973702c73356c383936307800"
+              },
+              "to": {
+                "ascii": "bootfb,keep",
+                "hex": "626f6f7466622c6b65657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/mipi-dsim": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "mipi-dsim-1,synopsys",
+                "hex": "6d6970692d6473696d2d312c73796e6f7073797300"
+              },
+              "to": {
+                "ascii": "bootfb,keep",
+                "hex": "626f6f7466622c6b65657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/mipi-dsim/lcd": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "lcd,summit",
+                "hex": "6c63642c73756d6d697400"
+              },
+              "to": {
+                "ascii": "bootfb,keep",
+                "hex": "626f6f7466622c6b65657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/pearl-sep": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "biosensor,pearl",
+                "hex": "62696f73656e736f722c706561726c00"
+              },
+              "to": {
+                "ascii": "disabled,pearl-sep",
+                "hex": "64697361626c65642c706561726c2d73657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/pmgr/clpc": {
+          "added": {
+            "ane-high-td-rate-thresh": {
+              "hex": "c5200000"
+            },
+            "audio-utilization-ki-down": {
+              "hex": "99190000"
+            },
+            "ca-client-complex-padding-us": {
+              "hex": "dc050000"
+            },
+            "ca-client-cpl-effort-tc-down": {
+              "hex": "e8030000"
+            },
+            "ca-client-cpl-min-deadline-us": {
+              "hex": "70170000"
+            },
+            "cpu-ui-boost-timeout-ms": {
+              "hex": "f4010000"
+            },
+            "cpu-ui-frequency-min": {
+              "hex": "18030000"
+            },
+            "hid-delivery-period": {
+              "hex": "e8030000"
+            },
+            "hid-delivery-timeout-ms": {
+              "ascii": "!",
+              "hex": "21000000"
+            },
+            "present-utilization-seeding": {
+              "hex": "01000000"
+            },
+            "touch-hid-frequency-min": {
+              "hex": "20040000"
+            },
+            "touch-hid-frequency-min-p": {
+              "hex": "98040000"
+            }
+          }
+        },
+        "/device-tree/arm-io/spmi": {
+          "added": {
+            "gen": {
+              "hex": "00000000"
+            }
+          },
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "spmi,gen0",
+                "hex": "73706d692c67656e3000"
+              },
+              "to": {
+                "ascii": "aapl,spmi",
+                "hex": "6161706c2c73706d6900"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/usb-complex/usb-ehci0/usb-ehci0-port1": {
+          "added": {
+            "usb-port-current-limit": {
+              "ascii": "d",
+              "hex": "64000000"
+            },
+            "usb-port-number": {
+              "hex": "01000000"
+            },
+            "usb-port-type": {
+              "hex": "02000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/usb-complex/usb-ohci0/usb-ohci0-port1": {
+          "added": {
+            "usb-port-current-limit": {
+              "ascii": "d",
+              "hex": "64000000"
+            },
+            "usb-port-number": {
+              "hex": "01000000"
+            },
+            "usb-port-type": {
+              "hex": "02000000"
+            }
+          }
+        },
+        "/device-tree/chosen": {
+          "added": {
+            "darwinos-userspace-reboot": {
+              "hex": "00000000"
+            },
+            "image4-cert-type": {
+              "hex": "00000000"
+            },
+            "no-protected-data-access": {
+              "hex": "01000000"
+            },
+            "xnu-boot-args": {
+              "ascii": "rd=md0 -v debug=0x10a",
+              "hex": "72643d6d6430202d762064656275673d307831306100"
+            }
+          },
+          "modified": {
+            "amfi-allows-trust-cache-load": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "debug-enabled": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-accessory-firmware": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-av-content-protection": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-transport-rm": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "protected-data-access": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            },
+            "sepfw-load-at-boot": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            }
+          }
+        },
+        "/device-tree/defaults": {
+          "added": {
+            "insecure_hpr": {
+              "hex": "01000000"
+            }
+          },
+          "modified": {
+            "trm-enabled": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            }
+          },
+          "deleted": [
+            "content-protect"
+          ]
+        },
+        "/device-tree/filesystems": {
+          "added": {
+            "DoNotUseSEP": {
+              "hex": "01000000"
+            }
+          }
+        },
+        "/device-tree/filesystems/fstab/preboot-vol": {
+          "modified": {
+            "vol.fs_type": {
+              "from": {
+                "ascii": "ro",
+                "hex": "726f00"
+              },
+              "to": {
+                "ascii": "rw",
+                "hex": "727700"
+              }
+            }
+          }
+        },
+        "/device-tree/filesystems/fstab/system-vol": {
+          "modified": {
+            "vol.fs_type": {
+              "from": {
+                "ascii": "ro",
+                "hex": "726f00"
+              },
+              "to": {
+                "ascii": "rw",
+                "hex": "727700"
+              }
+            }
+          }
+        },
+        "/device-tree/product": {
+          "added": {
+            "boot-ios-diagnostics": {
+              "hex": "01000000"
+            }
+          }
+        }
+      }
+    },
+    "dualboot_nosep": {
+      "added_nodes": {
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data": {
+          "os_env_type": {
+            "hex": "09000000"
+          },
+          "max_fs_entries": {
+            "hex": "04000000"
+          },
+          "name": {
+            "ascii": "fstab-ephemeral-devrecov-data",
+            "hex": "66737461622d657068656d6572616c2d6465767265636f762d6461746100"
+          },
+          "AAPL,phandle": {
+            "hex": "2c010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/ephemeral-diag-data-vol": {
+          "AAPL,phandle": {
+            "hex": "2e010000"
+          },
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,size=3145728,template=/private/var/",
+            "hex": "6e6f737569642c6e6f6465762c73697a653d333134353732382c74656d706c6174653d2f707269766174652f7661722f00"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_passno": {
+            "hex": "02000000"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/var",
+            "hex": "2f707269766174652f76617200"
+          },
+          "vol.fs_name": {
+            "ascii": "Data",
+            "hex": "4461746100"
+          },
+          "vol.fs_ephemeral": {
+            "hex": ""
+          },
+          "name": {
+            "ascii": "ephemeral-diag-data-vol",
+            "hex": "657068656d6572616c2d646961672d646174612d766f6c00"
+          },
+          "vol.fs_mntorder": {
+            "hex": "00000000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/hardware-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_role": {
+            "hex": "40010000"
+          },
+          "vol.fs_name": {
+            "ascii": "Hardware",
+            "hex": "486172647761726500"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/var/hardware",
+            "hex": "2f707269766174652f7661722f686172647761726500"
+          },
+          "vol.fs_passno": {
+            "hex": "02000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "06000000"
+          },
+          "name": {
+            "ascii": "hardware-vol",
+            "hex": "68617264776172652d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "30010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/preboot-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "ro",
+            "hex": "726f00"
+          },
+          "vol.fs_role": {
+            "hex": "10000000"
+          },
+          "vol.fs_name": {
+            "ascii": "Preboot",
+            "hex": "507265626f6f7400"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/preboot",
+            "hex": "2f707269766174652f707265626f6f7400"
+          },
+          "vol.fs_passno": {
+            "hex": "01000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "preboot-vol",
+            "hex": "707265626f6f742d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "2f010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/xart-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_role": {
+            "hex": "00010000"
+          },
+          "vol.fs_name": {
+            "ascii": "xART",
+            "hex": "7841525400"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/xarts",
+            "hex": "2f707269766174652f786172747300"
+          },
+          "vol.fs_passno": {
+            "hex": "01000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "02000000"
+          },
+          "name": {
+            "ascii": "xart-vol",
+            "hex": "786172742d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "2d010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment": {
+          "name": {
+            "ascii": "device-recovery-environment",
+            "hex": "6465766963652d7265636f766572792d656e7669726f6e6d656e7400"
+          },
+          "AAPL,phandle": {
+            "hex": "31010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/amfi-allows-trust-cache-load": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "amfi-allows-trust-cache-load",
+            "hex": "616d66692d616c6c6f77732d74727573742d63616368652d6c6f616400"
+          },
+          "property_name": {
+            "ascii": "amfi-allows-trust-cache-load",
+            "hex": "616d66692d616c6c6f77732d74727573742d63616368652d6c6f616400"
+          },
+          "AAPL,phandle": {
+            "hex": "34010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/ephemeral-devrecov-data-volume": {
+          "node": {
+            "ascii": "fstab",
+            "hex": "667374616200"
+          },
+          "replacement": {
+            "ascii": "fstab-ephemeral-devrecov-data",
+            "hex": "66737461622d657068656d6572616c2d6465767265636f762d6461746100"
+          },
+          "name": {
+            "ascii": "ephemeral-devrecov-data-volume",
+            "hex": "657068656d6572616c2d6465767265636f762d646174612d766f6c756d6500"
+          },
+          "AAPL,phandle": {
+            "hex": "32010000"
+          },
+          "parent": {
+            "ascii": "/filesystems",
+            "hex": "2f66696c6573797374656d7300"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/ephemeral-storage": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "ephemeral-storage",
+            "hex": "657068656d6572616c2d73746f7261676500"
+          },
+          "property_name": {
+            "ascii": "ephemeral-storage",
+            "hex": "657068656d6572616c2d73746f7261676500"
+          },
+          "AAPL,phandle": {
+            "hex": "33010000"
+          }
+        },
+        "/device-tree/osenvironments/trusted-darwinos-environment/set-userspace-reboot-rem": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "set-userspace-reboot-rem",
+            "hex": "7365742d7573657273706163652d7265626f6f742d72656d00"
+          },
+          "property_name": {
+            "ascii": "darwinos-userspace-reboot",
+            "hex": "64617277696e6f732d7573657273706163652d7265626f6f7400"
+          },
+          "AAPL,phandle": {
+            "hex": "35010000"
+          }
+        }
+      },
+      "removed_nodes": [
+        "/device-tree/filesystems/fstab/baseband-vol"
+      ],
+      "changed_node_properties": {
+        "/device-tree/arm-io/aop/iop-aop-nub": {
+          "added": {
+            "aop-target": {
+              "hex": "01000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/apcie": {
+          "added": {
+            "domain-id": {
+              "hex": "00000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/dart-isp": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "dart,t8020",
+                "hex": "646172742c743830323000"
+              },
+              "to": {
+                "ascii": "disabled,dart-isp",
+                "hex": "64697361626c65642c646172742d69737000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/isp": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "isp,t8020\u0000isp,s5l8960x",
+                "hex": "6973702c7438303230006973702c73356c383936307800"
+              },
+              "to": {
+                "ascii": "disabled,isp",
+                "hex": "64697361626c65642c69737000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/pearl-sep": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "biosensor,pearl",
+                "hex": "62696f73656e736f722c706561726c00"
+              },
+              "to": {
+                "ascii": "disabled,pearl-sep",
+                "hex": "64697361626c65642c706561726c2d73657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/pmgr/clpc": {
+          "added": {
+            "ane-high-td-rate-thresh": {
+              "hex": "c5200000"
+            },
+            "audio-utilization-ki-down": {
+              "hex": "99190000"
+            },
+            "ca-client-complex-padding-us": {
+              "hex": "dc050000"
+            },
+            "ca-client-cpl-effort-tc-down": {
+              "hex": "e8030000"
+            },
+            "ca-client-cpl-min-deadline-us": {
+              "hex": "70170000"
+            },
+            "cpu-ui-boost-timeout-ms": {
+              "hex": "f4010000"
+            },
+            "cpu-ui-frequency-min": {
+              "hex": "18030000"
+            },
+            "hid-delivery-period": {
+              "hex": "e8030000"
+            },
+            "hid-delivery-timeout-ms": {
+              "ascii": "!",
+              "hex": "21000000"
+            },
+            "present-utilization-seeding": {
+              "hex": "01000000"
+            },
+            "touch-hid-frequency-min": {
+              "hex": "20040000"
+            },
+            "touch-hid-frequency-min-p": {
+              "hex": "98040000"
+            }
+          }
+        },
+        "/device-tree/arm-io/spmi": {
+          "added": {
+            "gen": {
+              "hex": "00000000"
+            }
+          },
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "spmi,gen0",
+                "hex": "73706d692c67656e3000"
+              },
+              "to": {
+                "ascii": "aapl,spmi",
+                "hex": "6161706c2c73706d6900"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/usb-complex/usb-ehci0/usb-ehci0-port1": {
+          "added": {
+            "usb-port-current-limit": {
+              "ascii": "d",
+              "hex": "64000000"
+            },
+            "usb-port-number": {
+              "hex": "01000000"
+            },
+            "usb-port-type": {
+              "hex": "02000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/usb-complex/usb-ohci0/usb-ohci0-port1": {
+          "added": {
+            "usb-port-current-limit": {
+              "ascii": "d",
+              "hex": "64000000"
+            },
+            "usb-port-number": {
+              "hex": "01000000"
+            },
+            "usb-port-type": {
+              "hex": "02000000"
+            }
+          }
+        },
+        "/device-tree/chosen": {
+          "added": {
+            "darwinos-userspace-reboot": {
+              "hex": "00000000"
+            },
+            "image4-cert-type": {
+              "hex": "00000000"
+            },
+            "no-protected-data-access": {
+              "hex": "01000000"
+            },
+            "xnu-boot-args": {
+              "ascii": "-v debug=0x10a disable_display_underrun_panic=1 aks-endpoint=0 ramrod_disable_sep_load=1 launchd_unsecure_cache=1 ignition_force_dylib_root=rootfs",
+              "hex": "2d762064656275673d30783130612064697361626c655f646973706c61795f756e64657272756e5f70616e69633d3120616b732d656e64706f696e743d302072616d726f645f64697361626c655f7365705f6c6f61643d31206c61756e6368645f756e7365637572655f63616368653d312069676e6974696f6e5f666f7263655f64796c69625f726f6f743d726f6f74667300"
+            },
+            "xnu-root-matching": {
+              "ascii": "<dict><key>IOProviderClass</key><string>AppleAPFSVolume</string><key>IOPropertyMatch</key><dict><key>RoleValue</key><integer>1</integer><key>FullName</key><string>System</string><key>Size</key><integer>87220137984</integer></dict></dict>",
+              "hex": "3c646963743e3c6b65793e494f50726f7669646572436c6173733c2f6b65793e3c737472696e673e4170706c6541504653566f6c756d653c2f737472696e673e3c6b65793e494f50726f70657274794d617463683c2f6b65793e3c646963743e3c6b65793e526f6c6556616c75653c2f6b65793e3c696e74656765723e313c2f696e74656765723e3c6b65793e46756c6c4e616d653c2f6b65793e3c737472696e673e53797374656d3c2f737472696e673e3c6b65793e53697a653c2f6b65793e3c696e74656765723e38373232303133373938343c2f696e74656765723e3c2f646963743e3c2f646963743e00"
+            }
+          },
+          "modified": {
+            "amfi-allows-trust-cache-load": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "debug-enabled": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-accessory-firmware": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-av-content-protection": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-transport-rm": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "protected-data-access": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            },
+            "sepfw-load-at-boot": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            }
+          }
+        },
+        "/device-tree/defaults": {
+          "added": {
+            "insecure_hpr": {
+              "hex": "01000000"
+            }
+          },
+          "modified": {
+            "trm-enabled": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            }
+          },
+          "deleted": [
+            "content-protect"
+          ]
+        },
+        "/device-tree/filesystems": {
+          "added": {
+            "DoNotUseSEP": {
+              "hex": "01000000"
+            }
+          }
+        },
+        "/device-tree/filesystems/fstab/hardware-vol": {
+          "modified": {
+            "vol.fs_mntorder": {
+              "from": {
+                "hex": "06000000"
+              },
+              "to": {
+                "hex": "05000000"
+              }
+            }
+          }
+        },
+        "/device-tree/filesystems/fstab/update-vol": {
+          "modified": {
+            "vol.fs_mntorder": {
+              "from": {
+                "hex": "05000000"
+              },
+              "to": {
+                "hex": "04000000"
+              }
+            },
+            "vol.fs_role": {
+              "from": {
+                "hex": "c0000000"
+              },
+              "to": {
+                "hex": "02000000"
+              }
+            }
+          }
+        },
+        "/device-tree/product": {
+          "added": {
+            "boot-ios-diagnostics": {
+              "hex": "01000000"
+            }
+          }
+        }
+      }
+    },
+    "dualboot_sep": {
+      "added_nodes": {
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data": {
+          "os_env_type": {
+            "hex": "09000000"
+          },
+          "max_fs_entries": {
+            "hex": "04000000"
+          },
+          "name": {
+            "ascii": "fstab-ephemeral-devrecov-data",
+            "hex": "66737461622d657068656d6572616c2d6465767265636f762d6461746100"
+          },
+          "AAPL,phandle": {
+            "hex": "2c010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/ephemeral-diag-data-vol": {
+          "AAPL,phandle": {
+            "hex": "2e010000"
+          },
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,size=3145728,template=/private/var/",
+            "hex": "6e6f737569642c6e6f6465762c73697a653d333134353732382c74656d706c6174653d2f707269766174652f7661722f00"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_passno": {
+            "hex": "02000000"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/var",
+            "hex": "2f707269766174652f76617200"
+          },
+          "vol.fs_name": {
+            "ascii": "Data",
+            "hex": "4461746100"
+          },
+          "vol.fs_ephemeral": {
+            "hex": ""
+          },
+          "name": {
+            "ascii": "ephemeral-diag-data-vol",
+            "hex": "657068656d6572616c2d646961672d646174612d766f6c00"
+          },
+          "vol.fs_mntorder": {
+            "hex": "00000000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/hardware-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_role": {
+            "hex": "40010000"
+          },
+          "vol.fs_name": {
+            "ascii": "Hardware",
+            "hex": "486172647761726500"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/var/hardware",
+            "hex": "2f707269766174652f7661722f686172647761726500"
+          },
+          "vol.fs_passno": {
+            "hex": "02000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "06000000"
+          },
+          "name": {
+            "ascii": "hardware-vol",
+            "hex": "68617264776172652d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "30010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/preboot-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "ro",
+            "hex": "726f00"
+          },
+          "vol.fs_role": {
+            "hex": "10000000"
+          },
+          "vol.fs_name": {
+            "ascii": "Preboot",
+            "hex": "507265626f6f7400"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/preboot",
+            "hex": "2f707269766174652f707265626f6f7400"
+          },
+          "vol.fs_passno": {
+            "hex": "01000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "preboot-vol",
+            "hex": "707265626f6f742d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "2f010000"
+          }
+        },
+        "/device-tree/filesystems/fstab-ephemeral-devrecov-data/xart-vol": {
+          "vol.fs_mntopts": {
+            "ascii": "nosuid,nodev,nobrowse",
+            "hex": "6e6f737569642c6e6f6465762c6e6f62726f77736500"
+          },
+          "vol.fs_type": {
+            "ascii": "rw",
+            "hex": "727700"
+          },
+          "vol.fs_role": {
+            "hex": "00010000"
+          },
+          "vol.fs_name": {
+            "ascii": "xART",
+            "hex": "7841525400"
+          },
+          "vol.fs_file": {
+            "ascii": "/private/xarts",
+            "hex": "2f707269766174652f786172747300"
+          },
+          "vol.fs_passno": {
+            "hex": "01000000"
+          },
+          "vol.fs_mntorder": {
+            "hex": "02000000"
+          },
+          "name": {
+            "ascii": "xart-vol",
+            "hex": "786172742d766f6c00"
+          },
+          "AAPL,phandle": {
+            "hex": "2d010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment": {
+          "name": {
+            "ascii": "device-recovery-environment",
+            "hex": "6465766963652d7265636f766572792d656e7669726f6e6d656e7400"
+          },
+          "AAPL,phandle": {
+            "hex": "31010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/amfi-allows-trust-cache-load": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "amfi-allows-trust-cache-load",
+            "hex": "616d66692d616c6c6f77732d74727573742d63616368652d6c6f616400"
+          },
+          "property_name": {
+            "ascii": "amfi-allows-trust-cache-load",
+            "hex": "616d66692d616c6c6f77732d74727573742d63616368652d6c6f616400"
+          },
+          "AAPL,phandle": {
+            "hex": "34010000"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/ephemeral-devrecov-data-volume": {
+          "node": {
+            "ascii": "fstab",
+            "hex": "667374616200"
+          },
+          "replacement": {
+            "ascii": "fstab-ephemeral-devrecov-data",
+            "hex": "66737461622d657068656d6572616c2d6465767265636f762d6461746100"
+          },
+          "name": {
+            "ascii": "ephemeral-devrecov-data-volume",
+            "hex": "657068656d6572616c2d6465767265636f762d646174612d766f6c756d6500"
+          },
+          "AAPL,phandle": {
+            "hex": "32010000"
+          },
+          "parent": {
+            "ascii": "/filesystems",
+            "hex": "2f66696c6573797374656d7300"
+          }
+        },
+        "/device-tree/osenvironments/device-recovery-environment/ephemeral-storage": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "ephemeral-storage",
+            "hex": "657068656d6572616c2d73746f7261676500"
+          },
+          "property_name": {
+            "ascii": "ephemeral-storage",
+            "hex": "657068656d6572616c2d73746f7261676500"
+          },
+          "AAPL,phandle": {
+            "hex": "33010000"
+          }
+        },
+        "/device-tree/osenvironments/trusted-darwinos-environment/set-userspace-reboot-rem": {
+          "value": {
+            "hex": "01000000"
+          },
+          "name": {
+            "ascii": "set-userspace-reboot-rem",
+            "hex": "7365742d7573657273706163652d7265626f6f742d72656d00"
+          },
+          "property_name": {
+            "ascii": "darwinos-userspace-reboot",
+            "hex": "64617277696e6f732d7573657273706163652d7265626f6f7400"
+          },
+          "AAPL,phandle": {
+            "hex": "35010000"
+          }
+        }
+      },
+      "removed_nodes": [
+        "/device-tree/filesystems/fstab/baseband-vol"
+      ],
+      "changed_node_properties": {
+        "/device-tree/arm-io/aop/iop-aop-nub": {
+          "added": {
+            "aop-target": {
+              "hex": "01000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/apcie": {
+          "added": {
+            "domain-id": {
+              "hex": "00000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/dart-isp": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "dart,t8020",
+                "hex": "646172742c743830323000"
+              },
+              "to": {
+                "ascii": "disabled,dart-isp",
+                "hex": "64697361626c65642c646172742d69737000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/isp": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "isp,t8020\u0000isp,s5l8960x",
+                "hex": "6973702c7438303230006973702c73356c383936307800"
+              },
+              "to": {
+                "ascii": "disabled,isp",
+                "hex": "64697361626c65642c69737000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/pearl-sep": {
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "biosensor,pearl",
+                "hex": "62696f73656e736f722c706561726c00"
+              },
+              "to": {
+                "ascii": "disabled,pearl-sep",
+                "hex": "64697361626c65642c706561726c2d73657000"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/pmgr/clpc": {
+          "added": {
+            "ane-high-td-rate-thresh": {
+              "hex": "c5200000"
+            },
+            "audio-utilization-ki-down": {
+              "hex": "99190000"
+            },
+            "ca-client-complex-padding-us": {
+              "hex": "dc050000"
+            },
+            "ca-client-cpl-effort-tc-down": {
+              "hex": "e8030000"
+            },
+            "ca-client-cpl-min-deadline-us": {
+              "hex": "70170000"
+            },
+            "cpu-ui-boost-timeout-ms": {
+              "hex": "f4010000"
+            },
+            "cpu-ui-frequency-min": {
+              "hex": "18030000"
+            },
+            "hid-delivery-period": {
+              "hex": "e8030000"
+            },
+            "hid-delivery-timeout-ms": {
+              "ascii": "!",
+              "hex": "21000000"
+            },
+            "present-utilization-seeding": {
+              "hex": "01000000"
+            },
+            "touch-hid-frequency-min": {
+              "hex": "20040000"
+            },
+            "touch-hid-frequency-min-p": {
+              "hex": "98040000"
+            }
+          }
+        },
+        "/device-tree/arm-io/spmi": {
+          "added": {
+            "gen": {
+              "hex": "00000000"
+            }
+          },
+          "modified": {
+            "compatible": {
+              "from": {
+                "ascii": "spmi,gen0",
+                "hex": "73706d692c67656e3000"
+              },
+              "to": {
+                "ascii": "aapl,spmi",
+                "hex": "6161706c2c73706d6900"
+              }
+            }
+          }
+        },
+        "/device-tree/arm-io/usb-complex/usb-ehci0/usb-ehci0-port1": {
+          "added": {
+            "usb-port-current-limit": {
+              "ascii": "d",
+              "hex": "64000000"
+            },
+            "usb-port-number": {
+              "hex": "01000000"
+            },
+            "usb-port-type": {
+              "hex": "02000000"
+            }
+          }
+        },
+        "/device-tree/arm-io/usb-complex/usb-ohci0/usb-ohci0-port1": {
+          "added": {
+            "usb-port-current-limit": {
+              "ascii": "d",
+              "hex": "64000000"
+            },
+            "usb-port-number": {
+              "hex": "01000000"
+            },
+            "usb-port-type": {
+              "hex": "02000000"
+            }
+          }
+        },
+        "/device-tree/chosen": {
+          "added": {
+            "darwinos-userspace-reboot": {
+              "hex": "00000000"
+            },
+            "image4-cert-type": {
+              "hex": "00000000"
+            },
+            "no-protected-data-access": {
+              "hex": "01000000"
+            },
+            "xnu-boot-args": {
+              "ascii": "-v debug=0x10a disable_display_underrun_panic=1 ramrod_disable_sep_load=1 launchd_unsecure_cache=1 ignition_force_dylib_root=rootfs",
+              "hex": "2d762064656275673d30783130612064697361626c655f646973706c61795f756e64657272756e5f70616e69633d312072616d726f645f64697361626c655f7365705f6c6f61643d31206c61756e6368645f756e7365637572655f63616368653d312069676e6974696f6e5f666f7263655f64796c69625f726f6f743d726f6f74667300"
+            },
+            "xnu-root-matching": {
+              "ascii": "<dict><key>IOProviderClass</key><string>AppleAPFSVolume</string><key>IOPropertyMatch</key><dict><key>RoleValue</key><integer>1</integer><key>FullName</key><string>System</string><key>Size</key><integer>87220137984</integer></dict></dict>",
+              "hex": "3c646963743e3c6b65793e494f50726f7669646572436c6173733c2f6b65793e3c737472696e673e4170706c6541504653566f6c756d653c2f737472696e673e3c6b65793e494f50726f70657274794d617463683c2f6b65793e3c646963743e3c6b65793e526f6c6556616c75653c2f6b65793e3c696e74656765723e313c2f696e74656765723e3c6b65793e46756c6c4e616d653c2f6b65793e3c737472696e673e53797374656d3c2f737472696e673e3c6b65793e53697a653c2f6b65793e3c696e74656765723e38373232303133373938343c2f696e74656765723e3c2f646963743e3c2f646963743e00"
+            }
+          },
+          "modified": {
+            "amfi-allows-trust-cache-load": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "debug-enabled": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-accessory-firmware": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-av-content-protection": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "disable-transport-rm": {
+              "from": {
+                "hex": "00000000"
+              },
+              "to": {
+                "hex": "01000000"
+              }
+            },
+            "protected-data-access": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            }
+          }
+        },
+        "/device-tree/defaults": {
+          "added": {
+            "insecure_hpr": {
+              "hex": "01000000"
+            }
+          },
+          "modified": {
+            "trm-enabled": {
+              "from": {
+                "hex": "01000000"
+              },
+              "to": {
+                "hex": "00000000"
+              }
+            }
+          },
+          "deleted": [
+            "content-protect"
+          ]
+        },
+        "/device-tree/filesystems": {
+          "added": {
+            "DoNotUseSEP": {
+              "hex": "01000000"
+            }
+          }
+        },
+        "/device-tree/filesystems/fstab/hardware-vol": {
+          "modified": {
+            "vol.fs_mntorder": {
+              "from": {
+                "hex": "06000000"
+              },
+              "to": {
+                "hex": "05000000"
+              }
+            }
+          }
+        },
+        "/device-tree/filesystems/fstab/update-vol": {
+          "modified": {
+            "vol.fs_mntorder": {
+              "from": {
+                "hex": "05000000"
+              },
+              "to": {
+                "hex": "04000000"
+              }
+            },
+            "vol.fs_role": {
+              "from": {
+                "hex": "c0000000"
+              },
+              "to": {
+                "hex": "02000000"
+              }
+            }
+          }
+        },
+        "/device-tree/product": {
+          "added": {
+            "boot-ios-diagnostics": {
+              "hex": "01000000"
+            }
+          }
+        }
+      }
+    }
+  }
+}

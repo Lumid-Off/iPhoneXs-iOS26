@@ -1,0 +1,38 @@
+# Personal TSS tickets & per-device signed IMG4 containers (generated locally by fetch_im4m.py & pack_and_send.sh)
+build/*.im4m
+build/*.img4
+build/coproc_26_d321ap/*.img4
+
+# Uncompressed 59 MB raw kernelcache & >100 MB IPSW/DMG/System archives (auto-extracted / fetched locally)
+kernels/*.raw
+build/kernelcache.d321ap_26.raw
+build/kernelcache.d321ap_26.raw.*
+build/kc_uncomp.*
+build/ramdisk_26.im4p
+build/ramdisk_diag.*
+build/ramdisk_mtfw_sep_dualboot.*
+build/dmgs/
+build/ssh/
+build/gpt_*.json
+build/cpp_*.json
+build/d321ap_hardware_vol.tar.gz
+build/d321ap_baseband_vol.tar.gz
+build/stage2/system26.xs26ar
+build/stage2/data26.xs26ar
+build/stage2/cryptex_a12_gpu.xs26ar
+build/stage2/preboot26.xs26ar
+build/stage2/hardware26.xs26ar
+build/stage2/baseband26.xs26ar
+*.ipsw
+*.dmg
+*.dmg.aea
+*.bbfw
+*.o
+
+# OS / Python / irecovery state
+.DS_Store
+.irecovery
+__pycache__/
+*.pyc
+*.pyo
+.venv/

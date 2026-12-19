@@ -1,0 +1,98 @@
+{
+  "hybrid_a12_cryptex1_systemos": {
+    "base_dmg": "iPad11,2 26.0.1 (23A355) 043-93415-010.dmg.aea (AGXMetalA12 arm64e DSC + G11P 0x01000013/0x72 QuartzCore.metallib)",
+    "iphone12_3_3x_asset_catalog_overlays": [
+      "System/Library/Frameworks/WebKit.framework/Assets.car",
+      "System/Library/Frameworks/AuthenticationServices.framework/Assets.car",
+      "System/Library/Frameworks/SafariServices.framework/Assets.car",
+      "System/Library/PrivateFrameworks/PasswordManagerUI.framework/Assets.car",
+      "System/Library/PrivateFrameworks/MobileSafari.framework/Assets.car"
+    ]
+  },
+  "rootfs_gpu_metallib_sync": {
+    "copy_from": "/System/Cryptexes/OS/System/Library/Frameworks/QuartzCore.framework/default.metallib",
+    "copy_to": "/System/Library/Frameworks/QuartzCore.framework/default.metallib",
+    "pruned_a13_g12p_thin_binary_archives": [
+      "System/Library/CoreImage/PortraitFilters.cifilter/portrait_filters_archive_bin.metallib",
+      "System/Library/CoreImage/PortraitFilters.cifilter/portrait_filters_fullsize_archive_bin.metallib",
+      "System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/Space.metallib",
+      "System/Library/Frameworks/CoreImage.framework/ci_uberwrapper_bin.metallib",
+      "System/Library/Frameworks/CoreImage.framework/coreui_archive_bin.metallib",
+      "System/Library/Frameworks/CoreImage.framework/photo_style_archive_bin.metallib",
+      "System/Library/Frameworks/CoreImage.framework/redeye_repair_archive_bin.metallib",
+      "System/Library/Frameworks/CoreImage.framework/ubershader_archive_bin.metallib",
+      "System/Library/Frameworks/ImageIO.framework/archive.metallib",
+      "System/Library/NanoTimeKit/FaceBundles/KaleidoscopeFaceBundle.bundle/NTKKaleidoscopeShaders.metallib",
+      "System/Library/NanoTimeKit/FaceBundles/NTKWarlockFaceBundle.bundle/warlock.metallib",
+      "System/Library/PrivateFrameworks/ARKitCore.framework/deflicker-binary-applegpu_g12p.metallib",
+      "System/Library/PrivateFrameworks/ARKitCore.framework/deflicker-binary.metallib",
+      "System/Library/PrivateFrameworks/AppleCVAPhoto.framework/Resources/binaryArchive.g12p",
+      "System/Library/PrivateFrameworks/CMImaging.framework/binaryArchive.g12p",
+      "System/Library/PrivateFrameworks/CameraUI.framework/ShutterLiquid.metallib",
+      "System/Library/PrivateFrameworks/CoreRE.framework/default-binaryarchive.metallib",
+      "System/Library/PrivateFrameworks/CoreRE.framework/mxi-binaryarchive.metallib",
+      "System/Library/PrivateFrameworks/CoreRE3DGSFoundation.framework/archive.metallib",
+      "System/Library/PrivateFrameworks/IconRendering.framework/binary.metallib",
+      "System/Library/PrivateFrameworks/MXI.framework/mxi_archive.metallib",
+      "System/Library/PrivateFrameworks/MentalHealthUI.framework/archive.metallib",
+      "System/Library/PrivateFrameworks/NanoUniverse.framework/NUNICalliopeShadersCompanion.metallib",
+      "System/Library/PrivateFrameworks/Portrait.framework/binaryArchive.g12p",
+      "System/Library/PrivateFrameworks/RenderBox.framework/archive.metallib",
+      "System/Library/PrivateFrameworks/SiriUICore.framework/archive.metallib",
+      "System/Library/PrivateFrameworks/VectorKit.framework/metal_libraries/binary.metallib",
+      "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/KaleidoscopePoster.appex/NTKKaleidoscopeShaders.metallib",
+      "System/Library/VideoProcessors/DepthProcessorV1.bundle/binaryArchive.g12p",
+      "System/Library/VideoProcessors/DisparityV4.bundle/binaryArchive.g12p",
+      "System/Library/VideoProcessors/MattingV2.bundle/binaryArchive.g12p",
+      "System/Library/VideoProcessors/MetalFilter.bundle/binaryArchive.g12p",
+      "System/Library/VideoProcessors/NRFV1.bundle/binaryArchive.g12p",
+      "System/Library/VideoProcessors/SDOFRenderingV4.bundle/binaryArchive.g12p",
+      "System/Library/VideoProcessors/VideoStabilizationV2.bundle/binaryArchive.g12p"
+    ]
+  },
+  "driverkit_and_bcm4377_wifi_bt": {
+    "driverkit_dsc_path": "/System/DriverKit/System/Library/dyld/dyld_shared_cache_arm64e",
+    "dext_path": "/System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext",
+    "aladdink_platformconfig_sha256": "3e14f77a54b6fb38a123f56f8b1c7392cc4ba79597d585583331fceaa86bc4fd",
+    "aladdink_trx_16_20_382_sha256": "a073e3f33b85913ec26b62ad7852215be70ee3b4371fa6c79f0ca842daa967b9"
+  },
+  "xpc_launchd_plist_cache": {
+    "path": "/System/Library/xpc/launchd.plist",
+    "added_daemon": {
+      "/System/Library/LaunchDaemons/com.xs26.diag.plist": {
+        "EnablePressuredExit": false,
+        "KeepAlive": true,
+        "Label": "com.xs26.diag",
+        "POSIXSpawnType": "Interactive",
+        "ProgramArguments": [
+          "/usr/sbin/xs26_diag"
+        ],
+        "RunAtLoad": true,
+        "Umask": 0
+      }
+    },
+    "pruned_p11_only_and_pearl_daemons": [
+      "/System/Library/LaunchDaemons/com.apple.CarPlayApp.plist",
+      "/System/Library/LaunchDaemons/com.apple.SensorKitALSHelper.plist",
+      "/System/Library/LaunchDaemons/com.apple.activitysharingd.plist",
+      "/System/Library/LaunchDaemons/com.apple.appplaceholdersyncd.plist",
+      "/System/Library/LaunchDaemons/com.apple.biometrickitd.pearl.plist",
+      "/System/Library/LaunchDaemons/com.apple.facemetricsd.plist",
+      "/System/Library/LaunchDaemons/com.apple.fusiond.plist",
+      "/System/Library/LaunchDaemons/com.apple.nanobackupd.plist",
+      "/System/Library/LaunchDaemons/com.apple.nanoprefsyncd.plist",
+      "/System/Library/LaunchDaemons/com.apple.nanoregistryd.plist",
+      "/System/Library/LaunchDaemons/com.apple.sensorkitd.plist",
+      "/System/Library/LaunchDaemons/com.apple.subridged.plist",
+      "/System/Library/LaunchDaemons/com.apple.visioncompaniond.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.brook.brookcompaniond.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.companioncamerad.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.companionfindlocallyd.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.eventkitsyncd.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.nanomediaremotelinkagent.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.nanophone.server.plist",
+      "/System/Library/NanoLaunchDaemons/com.apple.remotemediaservicesd.plist",
+      "/System/Library/NanoLaunchDaemonsAltAccount/com.apple.nanosystemsettingsd.plist"
+    ]
+  }
+}
